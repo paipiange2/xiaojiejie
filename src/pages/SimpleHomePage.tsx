@@ -184,7 +184,7 @@ export function SimpleHomePage({
             <div className="leading-tight min-w-0">
               <div className="flex items-center gap-2">
                 <a
-                  href="https://github.com/paipiange"
+                  href="https://github.com/paipiange2"
                   target="_blank"
                   rel="noopener noreferrer"
                   title="拍片哥 · GitHub"
@@ -200,7 +200,7 @@ export function SimpleHomePage({
                 </span>
               </div>
               <div className="font-mono-code text-[10px] tracking-widest text-slate-400">
-                PAIPIANGE · GLOBAL SISTERS · {t.indexedCount(sortedList.length)}
+                PAIPIANGE2 · GLOBAL SISTERS · {t.indexedCount(sortedList.length)}
               </div>
             </div>
           </div>
@@ -228,11 +228,11 @@ export function SimpleHomePage({
             </div>
 
             <a
-              href="https://github.com/paipiange/xiaojiejie"
+              href="https://github.com/paipiange2/xiaojiejie"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              title="https://github.com/paipiange/xiaojiejie"
+              title="https://github.com/paipiange2/xiaojiejie"
               className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 hover:border-slate-300 hover:bg-slate-50 hover:text-slate-950 transition-colors no-underline"
             >
               <svg viewBox="0 0 24 24" aria-hidden="true" className="h-4 w-4 fill-current">

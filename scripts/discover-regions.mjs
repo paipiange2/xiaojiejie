@@ -119,7 +119,7 @@ async function runSparql(query) {
       const url = 'https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(query);
       const res = await fetch(url, {
         headers: {
-          'User-Agent': 'XiaojiejieDiscovery/1.0 (+https://github.com/paipiange/xiaojiejie)',
+          'User-Agent': 'XiaojiejieDiscovery/1.0 (+https://github.com/paipiange2/xiaojiejie)',
           Accept: 'application/sparql-results+json',
         },
         signal: AbortSignal.timeout(25000),

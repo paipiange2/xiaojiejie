@@ -94,7 +94,7 @@ async function fetchGroupHandles(codes) {
         const url = 'https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(q);
         const res = await fetch(url, {
           headers: {
-            'User-Agent': 'XiaojiejieCountries/1.0 (+https://github.com/paipiange/xiaojiejie)',
+            'User-Agent': 'XiaojiejieCountries/1.0 (+https://github.com/paipiange2/xiaojiejie)',
             Accept: 'application/sparql-results+json',
           },
           signal: AbortSignal.timeout(20000),

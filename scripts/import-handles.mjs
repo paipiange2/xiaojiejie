@@ -30,7 +30,7 @@ export async function verifyHandleViaFx(handle, region) {
     try {
       const res = await fetch(`https://api.fxtwitter.com/${encodeURIComponent(clean)}`, {
         headers: {
-          'User-Agent': 'XiaojiejieVerifier/1.0 (+https://github.com/paipiange/xiaojiejie)',
+          'User-Agent': 'XiaojiejieVerifier/1.0 (+https://github.com/paipiange2/xiaojiejie)',
           Accept: 'application/json',
         },
         signal: AbortSignal.timeout(8000),
